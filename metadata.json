@@ -1,0 +1,5 @@
+{
+  "name": "McDonald's NextGen",
+  "description": "High-converting McDonald's website with Gemini AI integration for personalized recommendations and smart ordering.",
+  "requestFramePermissions": ["geolocation"]
+}
